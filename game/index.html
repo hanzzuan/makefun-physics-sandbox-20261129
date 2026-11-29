@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Beam &amp; Ball Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">TUMBLEWORKS</div>
+    <div id="subtitle">beam &amp; ball sandbox</div>
+    <div id="hud">
+      <span class="hud-chip">Parts <b id="hud-parts">0</b></span>
+      <span class="hud-chip">Score <b id="hud-score">0</b></span>
+      <span class="hud-chip">Best <b id="hud-best">0</b></span>
+      <span class="hud-chip" id="hud-mode">BUILD</span>
+    </div>
+  </header>
+  <div id="toolbar" role="toolbar" aria-label="Build tools">
+    <button data-tool="beam" data-key="1" class="tool active" title="Beam (1) — drag between two points">Beam</button>
+    <button data-tool="block" data-key="2" class="tool" title="Block (2) — click to drop a block">Block</button>
+    <button data-tool="ball" data-key="3" class="tool" title="Ball (3) — click to drop a ball">Ball</button>
+    <button data-tool="wheel" data-key="4" class="tool" title="Wheel (4) — click to drop a wheel">Wheel</button>
+    <button data-tool="wrecker" data-key="5" class="tool" title="Wrecking ball (5) — click to hang one">Wrecker</button>
+    <button data-tool="pin" data-key="6" class="tool" title="Pin (6) — click a joint to pin or unpin it">Pin</button>
+    <button data-tool="erase" data-key="7" class="tool" title="Eraser (7) — click a part to remove it">Erase</button>
+    <span class="sep"></span>
+    <button id="btn-play" title="Play / pause (Space)">▶ Play</button>
+    <button id="btn-shake" title="Shake test (S) — 10 pts per block left standing">Shake test</button>
+    <button id="btn-wreck" title="Spawn a wrecking ball (W)">Wrecking ball</button>
+    <button id="btn-clear" title="Clear the yard (R)">Clear</button>
+    <button id="btn-sound" title="Mute (M)">Sound on</button>
+  </div>
+  <div id="stage">
+    <canvas id="game" width="1000" height="620"></canvas>
+    <div id="overlay"></div>
+  </div>
+  <footer id="help">
+    <span><b>1–7</b> tools · <b>B</b> next tool</span>
+    <span><b>Drag</b> place / pull parts</span>
+    <span><b>Space</b> play / pause</span>
+    <span><b>S</b> shake test</span>
+    <span><b>R</b> clear yard</span>
+    <span><b>Del</b> remove part</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
